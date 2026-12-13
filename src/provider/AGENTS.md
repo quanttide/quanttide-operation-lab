@@ -1,6 +1,6 @@
 # AGENTS（quanttide-operation-lab · src/provider）
 
-面向在原型服务端内工作的 agent 的指令。上级纪律见实验室根 [AGENTS.md](../../../AGENTS.md)。
+面向在原型服务端内工作的 agent 的指令。上级纪律见实验室根 [AGENTS.md](../../AGENTS.md)。
 
 ## 本 scope 是什么
 
